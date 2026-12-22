@@ -43,6 +43,15 @@
 #wk .yours p{margin:0 0 8px;font-size:14.5px;color:var(--muted);line-height:1.5}
 #wk .yours .textLink{font-size:14px}
 @media(max-width:600px){#wk .yours{margin:-8px 0 22px;padding:14px}#wk .yoursIcon{width:28px;height:28px;font-size:18px}}
+
+#wk s.was{opacity:.55;font-weight:600;text-decoration-thickness:.07em;margin-right:.1em}
+#wk .cost strong{font:inherit;letter-spacing:inherit;color:inherit}
+#wk .cost s.was{font-size:.48em;letter-spacing:-.02em;margin-right:.18em;vertical-align:.5em}
+#wk .btn .xmasPrice{white-space:nowrap}
+#wk .cost span{display:inline-block;white-space:nowrap;line-height:1.3}
+#wk .cost .xmasNote{display:block;margin-top:10px;color:var(--green);font-weight:600}
+@media(max-width:560px){#wk .hero .actions{flex-direction:column;align-items:stretch;gap:12px}#wk .hero .actions .btn{width:100%;flex:none;height:56px}}
+@media(max-width:350px){#wk .hero .actions .btn{font-size:16px;padding-inline:12px;gap:7px}}
 </style></head>
 <body>
 <div id="wk">
@@ -503,7 +512,7 @@
    <h1>From idea to<br>animated Short<br><em>with <span>Claude.<svg viewBox="0 0 235 24" preserveAspectRatio="none" aria-hidden="true"><path d="M3 19C61 2 156 -5 232 12c-68-5-147 0-220 11l9-5z"/></svg></span></em></h1>
    <p><strong>Give Claude a topic.</strong> It writes the hook and script, animates every scene, adds the voice and renders the finished Short. You only give notes.</p>
    <div class="actions">
-     <a class="btn primary" href="https://payhip.com/b/cx6t8">Get the full kit <span class="dot">·</span> $19.99 <svg class="ico " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></a>
+     <a class="btn primary" href="https://payhip.com/b/cx6t8">Get the full kit <span class="dot">·</span> <span class="xmasPrice"><s class="was">$39</s> $19.99</span> <svg class="ico " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></a>
      <button class="btn outline" type="button" data-demo="reel"><svg class="ico " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9.5"/><path d="m10 8 6 4-6 4Z" fill="currentColor" stroke-width="1"/></svg>Watch demo</button>
    </div>
    <div class="trust"><span><svg class="ico " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m4 12 5 5L20 6"/></svg>Pay once, no subscription</span><span><svg class="ico " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m4 12 5 5L20 6"/></svg>No coding required</span></div>
@@ -951,8 +960,8 @@
 
 <section class="section wrap pricing" id="price">
  <div>
-  <div class="eyebrow">Pricing</div>
-  <h2>$19.99 for the <em>whole kit</em></h2>
+  <div class="eyebrow" data-xmas-text="Pricing">Christmas sale · ends 31 Dec</div>
+  <h2><span class="xmasPrice"><s class="was">$39</s> $19.99</span> for the <em>whole kit</em></h2>
   <p>Make as many Shorts as you like for your own channels, including monetized videos. The kit takes about 20 minutes to set up.</p>
   <h3>What you’ll need</h3>
   <p>A Mac or Windows computer and a paid Claude plan with skills and local file access. Claude can help install Python and FFmpeg.</p>
@@ -960,7 +969,7 @@
  </div>
  <div class="buy">
   <div class="brand"><svg class="logo" aria-hidden="true" viewBox="0 0 42 42" fill="none"><path d="M3 11Q3 6 8 9L25 19Q28 21 25 23L8 33Q3 36 3 31Z" fill="#ff504d"/><path d="m15 4 22 14q5 3 0 6L15 38" stroke="#ff504d" stroke-width="5.6" stroke-linecap="round" stroke-linejoin="round"/></svg>Workflow Kit</div>
-  <div class="cost">$19.99 <span>one-time payment</span></div>
+  <div class="cost"><strong class="xmasPrice"><s class="was">$39</s> $19.99</strong> <span>one-time payment</span><span class="xmasNote">Christmas price until 31 Dec</span></div>
   <ul>
    <li><svg class="ico " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m4 12 5 5L20 6"/></svg>7 Claude skills and setup guide</li>
    <li><svg class="ico " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m4 12 5 5L20 6"/></svg>Starter template and example Short to learn from</li>
@@ -991,7 +1000,7 @@
 </section>
 <section class="closeOut center">
  <h2>Make your next Short <em>with Claude</em></h2>
- <div class="actions"><a class="btn primary" href="https://payhip.com/b/cx6t8">Get the kit · $19.99 <svg class="ico " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></a><a class="textLink" href="https://payhip.com/b/P8hIV">Try the free hook skill <svg class="ico " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></a></div>
+ <div class="actions"><a class="btn primary" href="https://payhip.com/b/cx6t8">Get the kit · <span class="xmasPrice">$19.99</span> <svg class="ico " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></a><a class="textLink" href="https://payhip.com/b/P8hIV">Try the free hook skill <svg class="ico " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></a></div>
 </section>
 </main>
 <footer><div class="wrap"><a class="brand" href="#wk"><svg class="logo" aria-hidden="true" viewBox="0 0 42 42" fill="none"><path d="M3 11Q3 6 8 9L25 19Q28 21 25 23L8 33Q3 36 3 31Z" fill="#ff504d"/><path d="m15 4 22 14q5 3 0 6L15 38" stroke="#ff504d" stroke-width="5.6" stroke-linecap="round" stroke-linejoin="round"/></svg>Workflow Kit</a><span>Independent creator toolkit for Claude</span><a href="#wk">Back to top ↑</a></div></footer>
@@ -999,7 +1008,7 @@
 <dialog aria-labelledby="wk-player-title">
  <div class="playerTop"><b id="wk-player-title">Starter template demo</b><button type="button" aria-label="Close demo"><svg class="ico " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m5 5 14 14M19 5 5 19"/></svg></button></div>
  <video controls controlsList="nodownload" playsinline preload="none" data-src="assets/template-preview.mp4" aria-label="Demo video"><track kind="captions" label="English" srclang="en" src="data:text/vtt;base64,V0VCVlRUCgowMDowMDowMC4wMDAgLS0+IDAwOjAwOjA0LjQyOCBsaW5lOjUyJQpUaGlzIGlzIGhvdyB0byBhbmltYXRlIGEgU2hvcnQgdGhhdCBuZXZlciBzaXRzIHN0aWxsIGZvciBtb3JlIHRoYW4gdHdvIHNlY29uZHMuCgowMDowMDowNC42NDggLS0+IDAwOjAwOjA4LjUxMyBsaW5lOjUyJQpJdCdzIGNhbGxlZCB0aGUgbW92aW5nIHBhbmVsLCBhbmQgaXQgZG9lc24ndCBuZWVkIGEgc2luZ2xlIGZhbmN5IGVmZmVjdC4KCjAwOjAwOjA4LjczMyAtLT4gMDA6MDA6MTIuNjc5IGxpbmU6NTIlClN0ZXAgb25lLCBldmVyeSBuZXcgdGhpbmcgYmx1cnMgaW4sIHNvIHRoZSBleWUgbmV2ZXIgaGFzIHRvIGp1bXAuCgowMDowMDoxMi44OTkgLS0+IDAwOjAwOjE1LjY5NyBsaW5lOjUyJQpCdXQgc3RlcCB0d28gaXMgd2hlcmUgbW9zdCBhbmltYXRpb25zIGdvIGZsYXQuCgowMDowMDoxNS45MTcgLS0+IDAwOjAwOjE5LjA2NSBsaW5lOjUyJQpFdmVyeSBrZXkgd29yZCBnZXRzIGRyYXduIG9uIHNjcmVlbiB3aGlsZSB0aGUgdm9pY2Ugc2F5cyBpdC4KCjAwOjAwOjE5LjI4NSAtLT4gMDA6MDA6MjIuMzEzIGxpbmU6NTIlCkFuZCBzdGVwIHRocmVlIGlzIHdoYXQgbWFrZXMgdmlld2VycyBsb29rIHdoZXJlIHlvdSB3YW50LgoKMDA6MDA6MjIuNTMzIC0tPiAwMDowMDoyNi40ODQgbGluZTo1MiUKVGhlIGhvc3QgZ2xhbmNlcyB1cCBhdCBldmVyeSBuZXcgdGhpbmcsIHNvIHRoZSB2aWV3ZXIncyBleWVzIGZvbGxvdy4KCjAwOjAwOjI2LjcwNCAtLT4gMDA6MDA6MjkuOTYyIGxpbmU6NTIlCkFuZCB0aGlzIHdob2xlIHZpZGVvIHdhcyBidWlsdCBmcm9tIHRoZSB0ZW1wbGF0ZSB5b3UganVzdCBvcGVuZWQuCg=="></video>
- <div class="playerFoot"><span>15 fps preview</span><a href="https://payhip.com/b/cx6t8">Get the kit · $19.99 <svg class="ico " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></a></div>
+ <div class="playerFoot"><span>15 fps preview</span><a href="https://payhip.com/b/cx6t8">Get the kit · <span class="xmasPrice">$19.99</span> <svg class="ico " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></a></div>
 </dialog>
 <script>(() => {
   const root = document.getElementById('wk');
@@ -1316,5 +1325,10 @@
 </div>
 
 <script>document.addEventListener("contextmenu",function(e){if(e.target.closest&&e.target.closest("video"))e.preventDefault()});</script>
+<script>/* Christmas sale: $39 -> $19.99 until the end of 31 Dec 2026 (CET). After that the page shows $39 again by itself. */
+(function(){if(Date.now()<Date.parse("2027-01-01T00:00:00+01:00"))return;
+document.querySelectorAll(".xmasPrice").forEach(function(e){e.textContent="$39"});
+document.querySelectorAll(".xmasNote").forEach(function(e){e.remove()});
+document.querySelectorAll("[data-xmas-text]").forEach(function(e){e.textContent=e.getAttribute("data-xmas-text")});})();</script>
 </body>
 </html>
